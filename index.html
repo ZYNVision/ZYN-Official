@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>ZYN — The Future Is Gold</title>
+  <meta name="description" content="ZYN is a conceptual digital community focused on innovation, transparency, ambition, and premium identity.">
+
+  <style>
+    :root {
+      --gold: #d6ad55;
+      --dark: #080808;
+      --panel: #111111;
+      --muted: #aaa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--dark);
+      color: #f5f5f5;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: rgba(8,8,8,.94);
+      border-bottom: 1px solid #292016;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 5px;
+    }
+
+    nav { display: flex; gap: 25px; }
+
+    nav a {
+      color: #ccc;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 70px 20px;
+      background:
+        radial-gradient(ellipse at center, #332713 0%, #14100a 28%, #080808 70%);
+    }
+
+    .crown {
+      color: var(--gold);
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      color: var(--gold);
+      font-size: clamp(65px, 13vw, 130px);
+      letter-spacing: 15px;
+      line-height: 1;
+      text-shadow: 0 0 35px #a77b2c55;
+    }
+
+    .hero h2 {
+      margin-top: 25px;
+      font-size: clamp(18px, 3vw, 28px);
+      letter-spacing: 7px;
+      font-weight: 400;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 20px auto 30px;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 28px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      letter-spacing: 2px;
+      font-size: 12px;
+      transition: .25s;
+    }
+
+    .button:hover {
+      background: var(--gold);
+      color: #080808;
+    }
+
+    section {
+      padding: 95px 9%;
+      border-top: 1px solid #211c13;
+    }
+
+    .section-title {
+      color: var(--gold);
+      font-size: 30px;
+      letter-spacing: 4px;
+      margin-bottom: 20px;
+    }
+
+    .section-text {
+      color: var(--muted);
+      max-width: 750px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid #302719;
+      padding: 28px;
+      border-radius: 5px;
+    }
+
+    .card h3 {
+      color: var(--gold);
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    .card p { color: var(--muted); font-size: 14px; }
+
+    .allocation {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 0;
+      border-bottom: 1px solid #302719;
+      color: #ccc;
+    }
+
+    .allocation strong { color: var(--gold); }
+
+    .notice {
+      margin-top: 25px;
+      padding: 18px;
+      border-left: 3px solid var(--gold);
+      background: #17130d;
+      color: #bbb;
+      font-size: 13px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 6px 12px;
+      border: 1px solid #8b713b;
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    footer {
+      padding: 35px 8%;
+      text-align: center;
+      border-top: 1px solid #302719;
+      color: #777;
+      font-size: 12px;
+    }
+
+    footer strong { color: var(--gold); }
+
+    @media (max-width: 650px) {
+      header { flex-direction: column; gap: 15px; }
+      nav { gap: 13px; flex-wrap: wrap; justify-content: center; }
+      nav a { font-size: 11px; }
+      section { padding: 70px 7%; }
+      .hero h1 { letter-spacing: 7px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#">ZYN</a>
+    <nav>
+      <a href="#about">ABOUT</a>
+      <a href="#vision">VISION</a>
+      <a href="#tokenomics">TOKENOMICS</a>
+      <a href="#roadmap">ROADMAP</a>
+      <a href="#community">COMMUNITY</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="crown">♛</div>
+      <h1>ZYN</h1>
+      <h2>THE FUTURE IS GOLD.</h2>
+      <p>A conceptual digital community built around ambition, innovation, transparency, and a bold vision for the future.</p>
+      <a class="button" href="#about">DISCOVER ZYN</a>
+    </div>
+
+    <section id="about">
+      <h2 class="section-title">ABOUT ZYN</h2>
+      <p class="section-text">
+        ZYN is a concept for a digital community inspired by the intersection
+        of internet culture, innovation, and premium identity.
+        More than a name, ZYN represents a vision built around creativity,
+        participation, and transparency.
+      </p>
+      <div class="status">CONCEPT PROJECT — IN DEVELOPMENT</div>
+    </section>
+
+    <section id="vision">
+      <h2 class="section-title">THE ZYN VISION</h2>
+      <p class="section-text">Three pillars define the identity of ZYN.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>01 — LUXURY</h3>
+          <p>A distinctive black-and-gold identity representing ambition, quality, and exclusivity.</p>
+        </div>
+        <div class="card">
+          <h3>02 — MEME CULTURE</h3>
+          <p>Internet creativity, humor, and a culture that brings people together.</p>
+        </div>
+        <div class="card">
+          <h3>03 — COMMUNITY</h3>
+          <p>A space built around participation, collaboration, and open communication.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tokenomics">
+      <h2 class="section-title">CONCEPT TOKENOMICS</h2>
+      <p class="section-text">A preliminary educational allocation model for a possible future fixed-supply concept.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>PROPOSED SUPPLY</h3>
+          <p>1,000,000,000 ZYN</p>
+        </div>
+        <div class="card">
+          <h3>SUPPLY MODEL</h3>
+          <p>Fixed supply — conceptual proposal</p>
+        </div>
+      </div>
+
+      <div style="margin-top:30px">
+        <div class="allocation"><span>Community</span><strong>40%</strong></div>
+        <div class="allocation"><span>Liquidity</span><strong>25%</strong></div>
+        <div class="allocation"><span>Project Reserve</span><strong>15%</strong></div>
+        <div class="allocation"><span>Development</span><strong>10%</strong></div>
+        <div class="allocation"><span>Creator</span><strong>10%</strong></div>
+      </div>
+
+      <div class="notice">
+        IMPORTANT: These figures are hypothetical and subject to change.
+        No official ZYN token has been created, minted, distributed, or launched.
+        There is currently no public trading market or liquidity pool.
+        This page does not offer investments or promise financial returns.
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <h2 class="section-title">ROADMAP</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>PHASE 01</h3>
+          <p>Brand identity, concept development, and website foundation.</p>
+        </div>
+        <div class="card">
+          <h3>PHASE 02</h3>
+          <p>Community planning, documentation, and transparency standards.</p>
+        </div>
+        <div class="card">
+          <h3>PHASE 03</h3>
+          <p>Explore useful platform features and educational technology projects.</p>
+        </div>
+        <div class="card">
+          <h3>PHASE 04</h3>
+          <p>Evaluate future possibilities responsibly, with clear documentation.</p>
+        </div>
+      </div>
+      <div class="notice">The roadmap is a preliminary vision, not a guarantee of future releases.</div>
+    </section>
+
+    <section id="community">
+      <h2 class="section-title">ROYAL COMMUNITY</h2>
+      <h3 style="color:#eee; margin-bottom:12px;">ONE COMMUNITY. ONE VISION.</h3>
+      <p class="section-text">
+        Not just a community. A royal movement.
+        ZYN Royals represents the people who share the vision and help shape the project.
+      </p>
+      <div class="status">COMMUNITY LINKS COMING SOON</div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>ZYN</strong> — THE FUTURE IS GOLD.
+    <p style="margin-top:10px;">A conceptual project. Not a financial product or investment offer.</p>
+    <p style="margin-top:8px;">© 2026 ZYN. All rights reserved.</p>
+  </footer>
+</body>
+</html>
